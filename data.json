@@ -1,0 +1,68 @@
+{
+    "hero": {
+        "title": "Sentuhan Kemewahan di Setiap Jendela",
+        "subtitle": "Hadirkan suasana elegan dan nyaman dengan koleksi gorden premium kami. Dibuat khusus sesuai ukuran dan gaya interior Anda.",
+        "button_text": "Konsultasi Gratis",
+        "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop"
+    },
+    "general": {
+        "logo": ""
+    },
+    "features": [
+        {
+            "icon": "fa-ruler-combined",
+            "title": "Custom Sizing",
+            "description": "Kami mengukur jendela Anda dengan presisi tinggi untuk memastikan gorden pas sempurna, tanpa celah yang mengganggu."
+        },
+        {
+            "icon": "fa-gem",
+            "title": "Bahan Premium",
+            "description": "Pilihan kain impor dan lokal berkualitas tinggi dengan berbagai tekstur, warna, dan motif yang tahan lama dan elegan."
+        },
+        {
+            "icon": "fa-clock",
+            "title": "Pengerjaan Cepat",
+            "description": "Tim profesional kami menjamin pengerjaan yang rapi dan tepat waktu, mulai dari survei hingga pemasangan selesai."
+        }
+    ],
+    "gallery": [
+        {
+            "image": "https://images.unsplash.com/photo-1549488352-227c6c2aaa74?q=80&w=1987&auto=format&fit=crop",
+            "title": "Gorden Minimalis Grey",
+            "category": "Modern"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1505693416388-b034680c5006?q=80&w=2070&auto=format&fit=crop",
+            "title": "Royal Gold Drapery",
+            "category": "Klasik"
+        },
+        {
+            "image": "https://images.unsplash.com/photo-1463320726281-696a41370481?q=80&w=2070&auto=format&fit=crop",
+            "title": "White Sheer Elegance",
+            "category": "Transparan"
+        }
+    ],
+    "testimonials": [
+        {
+            "text": "Pelayanan sangat memuaskan! Hasil pemasangan rapi dan kainnya benar-benar berkualitas. Ruang tamu saya jadi terlihat jauh lebih mewah.",
+            "author": "Siti Aminah",
+            "role": "Ibu Rumah Tangga"
+        },
+        {
+            "text": "Harganya sangat kompetitif dengan kualitas yang ditawarkan. Pilihan motifnya juga banyak dan modern. Recommended!",
+            "author": "Budi Purnomo",
+            "role": "Desainer Interior"
+        },
+        {
+            "text": "Pemasangan cepat dan bersih. Timnya sangat ramah saat konsultasi. Terima kasih LuxeGorden!",
+            "author": "Dewi Ratnasari",
+            "role": "Pemilik Cafe"
+        }
+    ],
+    "contact": {
+        "address": "Jl. Gorden Mewah No. 123, Jakarta Selatan, Indonesia",
+        "phone": "+62 812-3456-7890",
+        "email": "info@luxegorden.com",
+        "hours": "Senin - Sabtu: 09.00 - 17.00"
+    }
+}

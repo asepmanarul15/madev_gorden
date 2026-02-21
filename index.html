@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gorden Mewah & Elegan - Solusi Interior Anda</title>
+    <meta name="description"
+        content="Jasa pembuatan dan pemasangan gorden berkualitas premium untuk rumah, kantor, dan hotel. Hubungi kami untuk konsultasi gratis.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fbf8f3',
+                            100: '#f5efe4',
+                            200: '#eaddc4',
+                            300: '#dec29a',
+                            400: '#d2a673',
+                            500: '#c68a53',
+                            600: '#b87044',
+                            700: '#99583b',
+                            800: '#7d4936',
+                            900: '#653d2f',
+                        },
+                        accent: {
+                            gold: '#D4AF37',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #f5efe4;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23dec29a' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-gray-900 flex items-center gap-2">
+                <i class="fa-solid fa-layer-group text-brand-600"></i>
+                <span class="tracking-wide">Luxe<span class="text-brand-600">Gorden</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Beranda</a>
+                <a href="#features"
+                    class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Keunggulan</a>
+                <a href="#gallery" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Galeri</a>
+                <a href="#testimonials"
+                    class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Testimoni</a>
+                <a href="#contact"
+                    class="px-6 py-2.5 bg-brand-600 text-white rounded-full font-medium hover:bg-brand-700 transition-all shadow-lg hover:shadow-brand-500/30 transform hover:-translate-y-0.5">
+                    Hubungi Kami
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-600 hover:text-brand-600 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Placeholder for Hero Image - To be replaced by generated image -->
+            <div class="absolute inset-0 bg-gray-900/40 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop"
+                alt="Luxury Curtains" class="w-full h-full object-cover">
+        </div>
+
+        <div class="container mx-auto px-6 relative z-20 text-center md:text-left">
+            <div class="md:w-2/3 lg:w-1/2">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-brand-100 text-brand-800 text-sm font-semibold mb-6 animate-fade-in-up">
+                    ✨ Transformasi Ruangan Anda
+                </span>
+                <h1 class="text-4xl md:text-6xl font-serif font-bold text-white leading-tight mb-6 drop-shadow-lg">
+                    Sentuhan Kemewahan di Setiap Jendela
+                </h1>
+                <p class="text-lg md:text-xl text-gray-100 mb-10 leading-relaxed drop-shadow-md">
+                    Hadirkan suasana elegan dan nyaman dengan koleksi gorden premium kami. Dibuat khusus sesuai ukuran
+                    dan gaya interior Anda.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact"
+                        class="px-8 py-4 bg-brand-600 text-white rounded-full font-bold text-lg hover:bg-brand-700 transition-all shadow-xl hover:shadow-brand-500/40 transform hover:-translate-y-1">
+                        Konsultasi Gratis
+                    </a>
+                    <a href="#gallery"
+                        class="px-8 py-4 bg-white/10 backdrop-blur-sm text-white border border-white/30 rounded-full font-bold text-lg hover:bg-white/20 transition-all">
+                        Lihat Galeri
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-brand-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-4">Mengapa Memilih Kami?</h2>
+                <div class="w-20 h-1 bg-brand-500 mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Kami berkomitmen memberikan kualitas terbaik untuk
+                    kepuasan dan kenyamanan hunian Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-brand-100 rounded-2xl flex items-center justify-center mb-6 text-brand-600 text-2xl group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-ruler-combined"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Custom Sizing</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Kami mengukur jendela Anda dengan presisi tinggi untuk memastikan gorden pas sempurna, tanpa
+                        celah yang mengganggu.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-brand-100 rounded-2xl flex items-center justify-center mb-6 text-brand-600 text-2xl group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Bahan Premium</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Pilihan kain impor dan lokal berkualitas tinggi dengan berbagai tekstur, warna, dan motif yang
+                        tahan lama dan elegan.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div
+                        class="w-16 h-16 bg-brand-100 rounded-2xl flex items-center justify-center mb-6 text-brand-600 text-2xl group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Pengerjaan Cepat</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Tim profesional kami menjamin pengerjaan yang rapi dan tepat waktu, mulai dari survei hingga
+                        pemasangan selesai.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-4">Koleksi Terbaru</h2>
+                    <div class="w-20 h-1 bg-brand-500 rounded-full"></div>
+                </div>
+                <a href="#" class="text-brand-600 font-semibold hover:text-brand-700 flex items-center gap-2 group">
+                    Lihat Semua Koleksi <i
+                        class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gallery Item 1 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1549488352-227c6c2aaa74?q=80&w=1987&auto=format&fit=crop"
+                        alt="Gorden Minimalis"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-300 text-sm font-medium mb-1">Modern</span>
+                        <h3 class="text-white text-xl font-bold">Gorden Minimalis Grey</h3>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1505693416388-b034680c5006?q=80&w=2070&auto=format&fit=crop"
+                        alt="Gorden Klasik"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-300 text-sm font-medium mb-1">Klasik</span>
+                        <h3 class="text-white text-xl font-bold">Royal Gold Drapery</h3>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1463320726281-696a41370481?q=80&w=2070&auto=format&fit=crop"
+                        alt="Gorden Sheer"
+                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-300 text-sm font-medium mb-1">Transparan</span>
+                        <h3 class="text-white text-xl font-bold">White Sheer Elegance</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-brand-900 text-white relative overflow-hidden">
+        <!-- Decoration Circles -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl translate-x-1/3 translate-y-1/3">
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">Kata Pelanggan Kami</h2>
+                <div class="w-20 h-1 bg-brand-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10">
+                    <div class="flex text-accent-gold mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 italic">"Pelayanan sangat memuaskan! Hasil pemasangan rapi dan kainnya
+                        benar-benar berkualitas. Ruang tamu saya jadi terlihat jauh lebih mewah."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-brand-200 rounded-full flex items-center justify-center text-brand-800 font-bold text-xl">
+                            SA
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Siti Aminah</h4>
+                            <p class="text-sm text-gray-400">Ibu Rumah Tangga</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10">
+                    <div class="flex text-accent-gold mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 italic">"Harganya sangat kompetitif dengan kualitas yang ditawarkan.
+                        Pilihan motifnya juga banyak dan modern. Recommended!"</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-brand-200 rounded-full flex items-center justify-center text-brand-800 font-bold text-xl">
+                            BP
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Budi Purnomo</h4>
+                            <p class="text-sm text-gray-400">Desainer Interior</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10">
+                    <div class="flex text-accent-gold mb-4">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 italic">"Pemasangan cepat dan bersih. Timnya sangat ramah saat
+                        konsultasi. Terima kasih LuxeGorden!"</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 bg-brand-200 rounded-full flex items-center justify-center text-brand-800 font-bold text-xl">
+                            DR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white">Dewi Ratnasari</h4>
+                            <p class="text-sm text-gray-400">Pemilik Cafe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-brand-50 hero-pattern text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-5xl font-serif font-bold text-gray-900 mb-6">Siap Mempercantik Ruangan Anda?
+            </h2>
+            <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Dapatkan penawaran spesial dan konsultasi desain
+                gratis hari ini.</p>
+            <a href="#contact"
+                class="inline-block px-10 py-4 bg-brand-600 text-white rounded-full font-bold text-lg hover:bg-brand-700 transition-all shadow-xl hover:shadow-brand-500/40 transform hover:-translate-y-1">
+                Hubungi Kami Sekarang <i class="fa-solid fa-whatsapp ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-gray-400 py-16">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+            <!-- Brand Info -->
+            <div>
+                <a href="#" class="text-2xl font-serif font-bold text-white flex items-center gap-2 mb-6">
+                    <i class="fa-solid fa-layer-group text-brand-500"></i>
+                    <span class="tracking-wide">Luxe<span class="text-brand-500">Gorden</span></span>
+                </a>
+                <p class="mb-6 leading-relaxed">
+                    Menyediakan solusi gorden terbaik dengan kualitas premium untuk keindahan dan kenyamanan setiap
+                    ruangan Anda.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#"
+                        class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-600 hover:text-white transition-colors">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6">Tautan Cepat</h3>
+                <ul class="space-y-4">
+                    <li><a href="#home" class="hover:text-brand-500 transition-colors">Beranda</a></li>
+                    <li><a href="#features" class="hover:text-brand-500 transition-colors">Keunggulan</a></li>
+                    <li><a href="#gallery" class="hover:text-brand-500 transition-colors">Galeri Produk</a></li>
+                    <li><a href="#testimonials" class="hover:text-brand-500 transition-colors">Testimoni</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6">Layanan</h3>
+                <ul class="space-y-4">
+                    <li><a href="#" class="hover:text-brand-500 transition-colors">Gorden Rumah</a></li>
+                    <li><a href="#" class="hover:text-brand-500 transition-colors">Blinds Kantor</a></li>
+                    <li><a href="#" class="hover:text-brand-500 transition-colors">Pemasangan</a></li>
+                    <li><a href="#" class="hover:text-brand-500 transition-colors">Custom Design</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-white font-bold text-lg mb-6">Hubungi Kami</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot mt-1 text-brand-500"></i>
+                        <span>Jl. Gorden Mewah No. 123, Jakarta Selatan, Indonesia</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-brand-500"></i>
+                        <span>+62 812-3456-7890</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-brand-500"></i>
+                        <span>info@luxegorden.com</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-clock text-brand-500"></i>
+                        <span>Senin - Sabtu: 09.00 - 17.00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-16 pt-8 text-center text-sm">
+            <p>&copy; 2024 LuxeGorden. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.querySelector("button.md\\:hidden");
+        const menu = document.querySelector(".md\\:flex");
+
+        btn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+            menu.classList.toggle("flex");
+            menu.classList.toggle("flex-col");
+            menu.classList.toggle("absolute");
+            menu.classList.toggle("top-16");
+            menu.classList.toggle("left-0");
+            menu.classList.toggle("w-full");
+            menu.classList.toggle("bg-white");
+            menu.classList.toggle("p-6");
+            menu.classList.toggle("shadow-md");
+        });
+    </script>
+</body>
+
+</html>
